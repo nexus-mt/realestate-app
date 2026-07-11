@@ -6,6 +6,10 @@
 
 不動産アプリ（realestate-app）。物件情報の掲載・検索・問い合わせなどを想定した Web アプリケーション。
 
+## GitHubリポジトリ
+
+https://github.com/nexus-mt/realestate-app
+
 ## 技術スタック
 
 - **フレームワーク**: Next.js（App Router 想定）
